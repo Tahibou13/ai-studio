@@ -1,12 +1,12 @@
-Closes #
+## Ce que change cette PR (documents de coordination)
 
-## Ce que fait cette PR
+Issue liée : #
 
 ## Équipe / agent
 - Équipe : A | B
 - Agent : (ex. Claude Code, Cursor) ou humain
 
 ## Vérifications
-- [ ] Testé localement (comment :)
-- [ ] Aucun secret ajouté
-- [ ] Docs / ADR à jour si changement structurant
+- [ ] Aucun secret, aucune URL avec jeton
+- [ ] Ne modifie que ma section de STATUS.md
+- [ ] Changement de contrat ou d'architecture → ADR lié

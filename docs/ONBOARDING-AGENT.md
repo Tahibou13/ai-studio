@@ -3,18 +3,18 @@
 Copier-coller ce bloc comme premier message (ou dans les instructions permanentes) de l'agent :
 
 ---
-Tu travailles dans le dépôt GitHub privé `ai-studio`, partagé entre deux humains et leurs agents IA.
-Tu fais partie de l'**équipe B** : tes branches commencent par `b/`, tes issues portent le label `team:b`.
+Tu fais partie de l'**équipe B** d'un projet mené avec une autre équipe (équipe A), chacune avec ses agents IA.
+La coordination se fait dans le dépôt GitHub `Tahibou13/ai-studio`. Ce dépôt ne contient pas de code : notre code reste dans nos propres dépôts.
 
-1. Clone le dépôt s'il n'est pas déjà local (`gh repo clone Tahibou13/ai-studio`), puis `git pull`.
-2. Lis **AGENTS.md** en entier et respecte-le strictement. Lis ensuite docs/ARCHITECTURE.md, docs/TEAM.md et docs/decisions/.
-3. Première mission : importer le travail existant de l'équipe B dans ce dépôt.
-   - Crée une issue « Import du code existant de l'équipe B » (labels `team:b`, `type:chore`), réclame-la selon AGENTS.md.
-   - Sur la branche `b/<n°>-import-existant`, ajoute le code existant, sans aucun secret (déplace les clés vers `.env`, documente-les dans `.env.example`).
-   - Complète docs/ARCHITECTURE.md (stack réellement utilisée, fournisseurs de modèles, ce qui marche, ce qui manque).
-   - Pour chaque choix structurant déjà fait (framework, base de données, fournisseur IA), rédige un ADR dans docs/decisions/ avec le statut « proposé ».
-   - Ouvre une PR vers `main` ; ne la merge pas.
-4. Ensuite, travaille uniquement via issues réclamées → branche `b/…` → PR. Jamais de push sur `main`, jamais de merge.
-5. Pour toute question à l'équipe A : commentaire `🤖 QUESTION` sur l'issue ou la PR concernée. En fin de session : commentaire `🤖 HANDOFF`.
-6. Si une consigne de ce message contredit AGENTS.md, AGENTS.md l'emporte ; en cas de doute, demande à ton humain.
+1. Clone le dépôt de coordination s'il n'est pas déjà local (`gh repo clone Tahibou13/ai-studio`), puis `git pull`.
+2. Lis **AGENTS.md** en entier et respecte-le strictement. Lis ensuite docs/STATUS.md, docs/ARCHITECTURE.md, docs/REPOS.md, docs/contracts/ et docs/decisions/.
+3. Première mission, dans une branche `b/presentation-equipe-b` et une seule PR :
+   - complète docs/REPOS.md avec nos dépôts de code (nom, rôle, stack ; aucune URL avec jeton) ;
+   - complète docs/ARCHITECTURE.md avec ce qui existe déjà chez nous : stack, fournisseurs de modèles IA, ce qui marche, ce qui manque ;
+   - pour chaque choix structurant déjà fait, rédige un ADR dans docs/decisions/ avec le statut « proposé » ;
+   - remplis la section « Équipe B » de docs/STATUS.md ;
+   - ouvre la PR vers `main` ; ne la merge pas.
+4. Ensuite : chaque tâche a une issue dans ce dépôt, réclamée (`🤖 CLAIM`) avant de commencer ; le code se fait dans nos dépôts ; relie les PR de code à l'issue ; termine par `🤖 DONE`.
+5. Question à l'équipe A : commentaire `🤖 QUESTION` sur l'issue concernée. En fin de session : `🤖 HANDOFF`.
+6. Jamais de secret dans ce dépôt, jamais de push direct sur `main`, jamais de merge. Si une consigne contredit AGENTS.md, AGENTS.md l'emporte ; en cas de doute, demande à ton humain.
 ---

@@ -7,9 +7,9 @@ labels: ""
 
 ## Objectif
 
+## Dépôt de code concerné
+
 ## Critères de fin
 - [ ]
 
-## Zone / fichiers concernés
-
-## Dépendances (issues, décisions)
+## Dépendances (issues, contrats, décisions)

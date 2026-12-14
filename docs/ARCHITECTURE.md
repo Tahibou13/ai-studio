@@ -15,4 +15,4 @@
 - Paiement / crédits : ?
 
 ## Existant
-L'équipe B a déjà commencé un travail avec ses agents : à documenter ici lors de l'import dans le dépôt.
+Le code de l'équipe B existe déjà dans ses propres dépôts : en décrire ici la stack et les composants (voir aussi docs/REPOS.md).
